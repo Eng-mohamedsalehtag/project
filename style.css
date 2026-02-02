@@ -1,0 +1,164 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #1d2671, #c33764);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.container {
+  width: 420px;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+.category-container {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+/* .gamee {
+  display: flex;
+  align-items: center;
+} */
+
+.figure {
+  fill: transparent;
+  stroke: #fff;
+  stroke-width: 4px;
+}
+
+.figure-part {
+  display: none;
+}
+
+.word {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.word .letter {
+  border-bottom: 3px solid #fff;
+  margin: 0 5px;
+  width: 22px;
+  font-size: 26px;
+}
+
+.wrong-letters-container {
+  min-height: 30px;
+}
+
+#wrong-letters span {
+  color: #ff7675;
+  margin-right: 5px;
+}
+
+.keyboard {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.keyboard button {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  background: #2d3436;
+  color: #fff;
+}
+
+.keyboard button.correct {
+  background: #00b894;
+}
+
+.keyboard button.wrong {
+  background: #d63031;
+}
+
+.keyboard button:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+#change-word {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  background: #0fa46b;
+  color: #fff;
+  margin-top: 20px;
+}
+
+.popup-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.popup {
+  background: #222;
+  text-align: center;
+  width: 400px;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.popup-container.win .popup {
+  background: linear-gradient(135deg, #00b894, #55efc4);
+  color: #000;
+}
+
+.popup button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.notification-container {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #111;
+  padding: 8px 12px;
+  border-radius: 6px;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.notification-container.show {
+  opacity: 1;
+}
